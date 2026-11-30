@@ -2,6 +2,8 @@
 
 A fruit-themed reskin of the classic 2048 puzzle game, built as a single self-contained `index.html` file (no build step, no dependencies).
 
+![Gameplay](docs/screenshot.jpg)
+
 ## How to play
 
 - Use the **arrow keys** (desktop) or **swipe** (touch devices) to slide all tiles in one direction.
